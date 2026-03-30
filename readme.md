@@ -28,18 +28,18 @@ Traditional recommendation systems often treat customer actions as isolated even
 
 The system is divided into three distinct phases:
 
-### 1. Training Phase (`train_amp.py`)
+### 1. Training Phase 
 * **Model:** A custom `LoanTransformer` utilizing a 4-layer Transformer Encoder with 8 attention heads.
 * **Feature Fusion:** Combines categorical embeddings (Product IDs) with continuous feature projections (Income, Credit Score, DPD).
 * **Optimization:** Uses **Automatic Mixed Precision (AMP)** for 2x-3x faster training on NVIDIA GPUs without losing accuracy.
 * **Artifacts:** Exports a serialized `.pt` file containing model weights, Scikit-learn scalers, and label encoders.
 
-### 2. Inference Phase (`inference.py`)
+### 2. Inference Phase 
 * **Sequential Scoring:** Generates Top-3 product recommendations for the entire customer base.
 * **Probabilistic Output:** Converts raw model logits into calibrated confidence scores (0.0 - 1.0).
 * **Parquet Integration:** High-speed data writing using the Parquet format for downstream analytics.
 
-### 3. Intelligence Layer (`customer_intelligence_app.py`)
+### 3. Intelligence Layer 
 * **Interactive Dashboard:** A Streamlit-based UI for executives and campaign managers.
 * **Multi-Objective Analysis:** Visualizes the "Pareto Front" of Risk vs. Revenue.
 * **Graph Analytics:** Maps product affinities using NetworkX to identify complementary product bundles.
@@ -65,7 +65,7 @@ The system is divided into three distinct phases:
 ├── loan_transformer_stable.pt 
 ├── train.py                                    # Optimized training script
 ├── inference.py                                    # Batch scoring & recommendation script
-├── customer_intelligence_app.py                    # Streamlit business dashboard
+├── insight.py                    # Streamlit business dashboard
 └── README.md                                       # Project documentation
 ```
 

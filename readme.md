@@ -2,24 +2,17 @@
 
 An end-to-end, production-ready deep learning pipeline designed to predict the next financial product for a customer based on their sequential transaction history and evolving risk profile. This project leverages **Transformer Architectures** to capture long-term temporal dependencies in customer behavior, translating raw AI probabilities into actionable business signals.
 
----
-
-## Overview
 Traditional recommendation systems often treat customer actions as isolated events. This engine treats a customer's financial journey as a **sequence**, using self-attention mechanisms to understand how past product holdings (e.g., an Auto Loan 2 years ago) influence the current propensity for a new product (e.g., a Personal Loan or Insurance).
+
+### ▶ Demo
+[![Watch Demo](demo_insight.gif)](https://drive.google.com/file/d/17XNLQ99mtwCx6ozWvDipU_-smBEFTXKq/view?usp=drive_link)
 
 ### Key Business Outcomes:
 * **Precision Targeting:** High-confidence lead generation for sales teams.
 * **Revenue Optimization:** Prioritizing outreach based on "Expected Revenue" (Confidence × Margin).
 * **Risk Mitigation:** Real-time filtering of recommendations for customers with high DPD (Days Past Due).
 * **Cross-Sell Strategy:** Identifying "Multi-Product" opportunities where a customer shows high affinity for multiple products simultaneously.
-
-## Demo Video
-
-### ▶ Demo
-
-[![Watch Demo](demo_insight.gif)](https://drive.google.com/file/d/17XNLQ99mtwCx6ozWvDipU_-smBEFTXKq/view?usp=drive_link)
-
-
+  
 ---
 
 ## Architecture & Technical Workflow
@@ -105,5 +98,6 @@ streamlit run insight.py
 * **Segment Fingerprints:** Radar charts showing the behavioral DNA of different customer segments.
 * **Campaign Export:** One-click download of "Campaign Ready" lists for CRM integration.
 
----
+## Author
+**Tanup vats**
 
